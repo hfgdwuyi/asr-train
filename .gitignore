@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+checkpoints/*.pt
+checkpoints/*.tflite
+checkpoints/*.onnx
+checkpoints/logs/
+.DS_Store
